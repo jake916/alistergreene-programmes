@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-obsidian: #051408;
+  --color-pine: #142D25;
+  --color-forest-card: #0E2112;
+  --color-forest-btn: #294E19;
+  --color-mint-canvas: #F2FAF3;
+  --color-mint-soft: #EDF7EE;
+  --color-mint-card: #F0F8F1;
+  --color-pastel-lime: #F2FCE9;
+  --color-mint-badge: #D8F7C6;
+  --color-electric-lime: #70E000;
+  --color-fresh-lime: #93E360;
+  --color-ink-muted: #525B54;
+  --color-border-light: #E5ECE6;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-familjen), var(--font-inter), ui-sans-serif, sans-serif;
+  --font-display: var(--font-jakarta), var(--font-familjen), ui-sans-serif, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    color: #051408;
+    background-color: #ffffff;
+  }
+}
+
+.mint-hero-gradient {
+  background: radial-gradient(
+      900px circle at 15% 10%,
+      rgba(147, 227, 96, 0.16),
+      transparent 60%
+    ),
+    radial-gradient(
+      700px circle at 88% 20%,
+      rgba(112, 224, 0, 0.1),
+      transparent 55%
+    ),
+    linear-gradient(180deg, #eff8f0 0%, #f5fbf6 100%);
+}
+
+.mint-section-gradient {
+  background: linear-gradient(180deg, #f2faf3 0%, #eef7ef 100%);
+}
+
+.lime-banner-pattern {
+  background-color: #93e360;
+  background-image: radial-gradient(
+      circle at 12% 85%,
+      rgba(255, 255, 255, 0.28) 0%,
+      transparent 42%
+    ),
+    radial-gradient(
+      circle at 88% 18%,
+      rgba(5, 20, 8, 0.06) 0%,
+      transparent 40%
+    );
+}
